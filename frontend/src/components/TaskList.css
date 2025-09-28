@@ -1,0 +1,60 @@
+.task-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* space between cards */
+  padding: 1rem;
+}
+
+.task-card {
+  flex: 1 1 250px; /* flexible width, min 250px */
+  background-color: #fff9c4; /* default pending */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.task-card.completed {
+  background-color: #c8e6c9; /* light green for completed */
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+}
+
+.task-info h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.task-info p {
+  margin: 0;
+  color: #555;
+}
+
+.task-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+  gap: 0.5rem;
+}
+
+.edit-btn {
+  background-color: #42a5f5;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #ef5350;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,16 @@
+/* Container for the whole page */
+.homepage-container {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  background-color: #f3f6f9; /* LinkedIn-like light gray background */
+  min-height: 100vh;
+}
+
+/* Title */
+.homepage-title {
+  text-align: center;
+  color: #2a2a72; /* Dark blue */
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
